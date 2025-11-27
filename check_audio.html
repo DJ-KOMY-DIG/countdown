@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <audio id="audio" src="Countdown.mp3" preload="metadata"></audio>
+    <script>
+        const audio = document.getElementById('audio');
+        audio.onloadedmetadata = function () {
+            document.body.innerText = "Duration: " + audio.duration;
+        };
+    </script>
+</body>
+
+</html>
